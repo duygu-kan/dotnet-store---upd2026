@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <title>@ViewData["Title"] - Admin</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"/>
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <!-- ADMIN CSS -->
+    <link rel="stylesheet" href="~/css/admin.css" asp-append-version="true" />
+</head>
+
+<body class="admin-body">
+
+<div class="admin-wrapper">
+
+    <!-- SIDEBAR -->
+    <nav class="admin-menu">
+
+        <a asp-controller="Admin" asp-action="Index" class="active">
+            <i class="fa fa-chart-line"></i> Dashboard
+        </a>
+
+        <a asp-controller="Admin" asp-action="Urunler">
+            <i class="fa fa-box"></i> Ürünler
+        </a>
+
+        <a asp-controller="Admin" asp-action="Kategoriler">
+            <i class="fa fa-tags"></i> Kategoriler
+        </a>
+
+        <a asp-controller="Admin" asp-action="Siparisler">
+            <i class="fa fa-shopping-cart"></i> Siparişler
+        </a>
+
+        <a asp-controller="Admin" asp-action="Kullanicilar">
+            <i class="fa fa-users"></i> Kullanıcılar
+        </a>
+
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="admin-content">
+
+        <!-- TOPBAR -->
+        <header class="admin-topbar">
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <span class="text-light"> "Kullanıcı"</span>
+                <a asp-controller="Account" asp-action="Logout" class="btn btn-sm btn-outline-warning">
+                    Çıkış
+                </a>
+            </div>
+        </header>
+
+        <!-- PAGE -->
+        <main class="admin-main">
+            @RenderBody()
+        </main>
+
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="~/admin/js/admin.js"></script>
+
+@RenderSection("Scripts", false)
+
+</body>
+</html>

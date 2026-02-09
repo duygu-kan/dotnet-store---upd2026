@@ -1,0 +1,61 @@
+@model UrunCreateModel
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Yeni Ürün";
+}
+
+<h4 class="mb-3">Yeni Ürün Ekle</h4>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+
+    <div class="mb-3">
+        <label asp-for="UrunAdi" class="form-label"></label>
+        <input asp-for="UrunAdi" class="form-control" />
+        <span asp-validation-for="UrunAdi" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Aciklama" class="form-label"></label>
+        <textarea asp-for="Aciklama" class="form-control"></textarea>
+        <span asp-validation-for="Aciklama" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Fiyat" class="form-label"></label>
+        <input asp-for="Fiyat" class="form-control" />
+        <span asp-validation-for="Fiyat" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="KategoriId" class="form-label"></label>
+        <select asp-for="KategoriId"
+                asp-items="ViewBag.kategoriler"
+                class="form-select">
+            <option value="">Seçiniz</option>
+        </select>
+        <span asp-validation-for="KategoriId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Resim" class="form-label"></label>
+        <input asp-for="Resim" type="file" class="form-control" />
+    </div>
+
+    <div class="form-check mb-2">
+        <input asp-for="Aktif" class="form-check-input" />
+        <label asp-for="Aktif" class="form-check-label"></label>
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="Anasayfa" class="form-check-input" />
+        <label asp-for="Anasayfa" class="form-check-label"></label>
+    </div>
+
+    <button type="submit" class="btn btn-success">Kaydet</button>
+    <a asp-action="Index" class="btn btn-secondary">İptal</a>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

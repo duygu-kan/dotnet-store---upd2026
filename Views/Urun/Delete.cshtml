@@ -1,0 +1,31 @@
+@model Urun
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body text-center">
+
+                <p>
+                    <strong>@Model.UrunAdi</strong> isimli ürünü silmek istiyor musunuz?
+                </p>
+
+                <form asp-action="DeleteConfirm" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@Model.Id" />
+
+                    <button type="submit" class="btn btn-danger me-2">
+                        Sil
+                    </button>
+
+                    <a asp-action="Index" class="btn btn-secondary">
+                        İptal
+                    </a>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</div>

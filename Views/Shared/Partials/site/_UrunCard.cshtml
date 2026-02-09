@@ -1,0 +1,26 @@
+@model UrunGetModel
+
+<div class="card h-100 shadow-sm">
+    <img src="~/img/@Model.Resim" class="card-img-top" alt="@Model.UrunAdi">
+
+    <div class="card-body">
+        <h6 class="fw-semibold">@Model.UrunAdi</h6>
+
+        
+            @Model.Aciklama?.Length > 80
+                ? Model.Aciklama.Substring(0, 80) + "..."
+                : Model.Aciklama
+        
+
+        <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-primary">@Model.Fiyat ₺</span>
+
+            <a asp-controller="Urun"
+               asp-action="Details"
+               asp-route-id="@Model.Id"
+               class="btn btn-sm btn-outline-dark">
+                İncele
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,7 @@
+  @{
+      Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Dashboard";
+   }
+
+  @await Html.PartialAsync("Partials/Admin/_AdminCard")
+  @await Html.PartialAsync("Partials/Admin/_NewOrders")

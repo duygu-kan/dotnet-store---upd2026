@@ -1,0 +1,48 @@
+@model List<Siparis>
+
+@{
+    ViewData["Title"] = "Siparişler";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2>Siparişler</h2>
+
+<table class="table table-dark table-striped mt-4">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Müşteri</th>
+            <th>Tarih</th>
+            <th>Durum</th>
+            <th>Tutar</th>
+        </tr>
+    </thead>
+    <tbody>
+       @if (Model != null && Model.Any())
+{
+    foreach (var s in Model)
+    {
+        <tr>
+            <td>@s.Id</td>
+            <td>@s.MusteriAdi</td>
+            <td>@s.Tarih.ToString("dd.MM.yyyy")</td>
+            <td>
+                <span class="badge bg-warning text-dark">
+                    @s.Durum
+                </span>
+            </td>
+            <td>@s.ToplamTutar ₺</td>
+        </tr>
+    }
+}
+else
+{
+    <tr>
+        <td colspan="5" class="text-center text-muted">
+            Henüz sipariş yok
+        </td>
+    </tr>
+}
+
+    </tbody>
+</table>

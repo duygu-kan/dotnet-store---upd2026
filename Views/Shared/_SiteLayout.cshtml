@@ -1,0 +1,217 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>RDK</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+ <!-- Favicons -->
+<link href="~/assets/img/favicon.png" rel="icon">
+<link href="~/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+<!-- Vendor CSS Files -->
+<link href="~/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="~/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+<link href="~/assets/vendor/aos/aos.css" rel="stylesheet">
+<link href="~/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+<link href="~/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+<!-- Main CSS -->
+<link href="~/assets/css/main.css" rel="stylesheet">
+
+<!-- Product CSS -->
+<link href="~/assets/css/urun.css" rel="stylesheet" asp-append-version="true" />
+
+<!-- Home CSS -->
+<link rel="stylesheet" href="~/assets/css/home.css" asp-append-version="true" />
+
+  <!-- Swiper CSS -->
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+
+
+  <!-- =======================================================
+  * Template Name: Instant
+  * Template URL: https://bootstrapmade.com/newtemplate-bootstrap-website-template/
+  * Updated: Jul 07 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+    @RenderSection("Bar", required: false)
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename">RDK Elektronik</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+  <ul>
+
+    <li>
+      <a href="#hero" class="active">Ana Sayfa</a>
+    </li>
+
+    <li>
+      <a href="#about">Hakkımızda</a>
+    </li>
+
+    <li>
+      <a asp-controller="Urun" asp-action="List">Ürünler</a>
+    </li>
+
+    <li>
+      <a href="#services">Çözümlerimiz</a>
+    </li>
+
+    <li>
+      <a href="#features">Neden Biz?</a>
+    </li>
+
+    <li>
+      <a href="#contact">İletişim</a>
+    </li>
+
+  </ul>
+
+  <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+</nav>
+
+<a href="https://wa.me/905XXXXXXXXX"
+   target="_blank"
+   class="btn-getstarted d-none d-xl-inline-flex align-items-center gap-2">
+  <i class="bi bi-whatsapp"></i>
+  Teklif Al
+</a>
+
+
+    </div>
+  </header>
+
+  <main class="main">
+
+  
+@RenderBody()
+  </main>
+  
+
+<footer id="footer" class="footer dark-background">
+
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- LOGO & ABOUT -->
+      <div class="col-lg-4 col-md-6 footer-about">
+        <a href="#hero" class="logo d-flex align-items-center">
+          <span class="sitename">RDK</span>
+        </a>
+        <p>
+          RDK Elektronik; tarımsal sulama otomasyonu, güneş paneli temizleme
+          robotları ve uzaktan kontrol sistemleri alanlarında yenilikçi
+          çözümler sunar.
+        </p>
+
+        <div class="social-links d-flex mt-3">
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- SOLUTIONS -->
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4>Çözümlerimiz</h4>
+        <ul>
+          <li><a href="#">Tarımsal Sulama Sistemleri</a></li>
+          <li><a href="#">Güneş Paneli Temizleme Robotu</a></li>
+          <li><a href="#">Uzaktan Kontrol Sistemleri</a></li>
+          <li><a href="#">Elektrikli Yük Araçları</a></li>
+        </ul>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4>Kurumsal</h4>
+        <ul>
+          <li><a href="#about">Hakkımızda</a></li>
+          <li><a href="#services">Hizmetler</a></li>
+          <li><a href="#features">Neden RDK?</a></li>
+          <li><a href="#contact">İletişim</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div class="col-lg-4 col-md-6 footer-contact">
+        <h4>İletişim</h4>
+        <p>
+          Denizli, Türkiye <br><br>
+          <strong>Telefon:</strong> +90 5XX XXX XX XX<br>
+          <strong>Email:</strong> info@rdkelektronik.com
+        </p>
+
+        <a href="https://wa.me/905XXXXXXXXX"
+           target="_blank"
+           class="btn btn-success mt-3 d-inline-flex align-items-center gap-2">
+          <i class="bi bi-whatsapp"></i>
+          WhatsApp’tan Yaz
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ALT BAR -->
+  <div class="container text-center mt-4">
+    <div class="copyright">
+      © <strong>RDK Elektronik</strong> – Tüm Hakları Saklıdır.
+    </div>
+    <div class="credits">
+      Designed by <span>RDK Team</span>
+    </div>
+  </div>
+
+</footer>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/905061905180" 
+   class="whatsapp-float" 
+   target="_blank" 
+   aria-label="WhatsApp ile iletişime geç">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+
+  <!-- Vendor JS Files -->
+  <script src="~/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  @* <script src="~/assets/vendor/php-email-form/validate.js"></script> *@
+  <script src="~/assets/vendor/aos/aos.js"></script>
+  <script src="~/assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="~/assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="~/assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="~/assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="~/assets/js/main.js"></script>
+
+
+
+
+</body>
+
+</html>

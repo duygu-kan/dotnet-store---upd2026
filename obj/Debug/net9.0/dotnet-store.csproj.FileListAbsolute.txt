@@ -1,0 +1,744 @@
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\appsettings.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.staticwebassets.runtime.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.staticwebassets.endpoints.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.exe
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.deps.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.runtimeconfig.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.pdb
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.AssemblyInfo.cs
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.RazorAssemblyInfo.cache
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.RazorAssemblyInfo.cs
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\scopedcss\bundle\dotnet-store.styles.css
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\ybqhv9wpbv-vwipl5cvsg.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\48lvmql9bb-wqhl0zxvjx.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\v6fbf8u7hm-l6j59c68gs.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\2v6xp16du8-61n19gt1b8.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\t7hgfmq9h6-f6guyl0605.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\prp9f1ih76-xtxxf3hu2r.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\d6xi74t1eo-bqjiyaj88i.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\bczleuiame-c2jlpeoesf.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mowre5qin0-erw9l3u2r3.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\j0e5e27uvt-aexeepp0ev.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\qea37c3vz3-d7shbmvgxk.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\w8043o64n7-ausgxo2sd3.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\x3w9whbfxm-k8d9w2qqmf.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\d7yidiua4a-cosvhxvwiu.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7fbjfn6esv-ub07r2b239.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\we7vu4vplo-fvhpjtyr6v.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\hriwo8fg9p-b7pk76d08c.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\q40zvspqsy-fsbi9cje9m.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\9pp45kcvm6-rzd6atqjts.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\z0lqrdovhm-ee0r1s7dh0.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\r5tbkymd28-dxx9fxp4il.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\afb3wki1ps-jd9uben2k1.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\51a581u5pe-khv3u5hwcm.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\kongjxjzlh-r4e9w2rdcm.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\y2nrnakdvp-lcd1t2u6c8.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\edztotycqx-c2oey78nd0.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\d4itx7kl9j-tdbxkamptv.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\lqymlb8z0d-j5mq2jizvt.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\bsufrrpzwh-06098lyss8.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\ptg7zf03ry-nvvlpmu67g.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\djp9ztln5t-s35ty4nyc5.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mh6qpevfjp-pj5nd1wqec.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\75c22zklg5-46ein0sx1k.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7pk3ufpkrk-v0zj4ognzu.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\rc56k1xgxh-37tfw0ft22.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\9ak269depl-hrwsygsryq.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\nz9zht9tnt-pk9g2wxc8p.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\gbr9vdp9eh-ft3s53vfgj.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\xaftpstwhu-6cfz1n2cew.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\lfhfpl1uhq-6pdc2jztkx.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\m96audmhfi-493y06b0oq.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\4e12ivfcij-iovd86k7lj.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7j8e6yn5fp-vr1egmr9el.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\6w8hojrmdk-kbrnm935zg.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\i3go1sv32n-jj8uyg4cgr.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7g8f8j56gh-y7v9cxd14o.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\2ftcz011n8-notf2xhcfb.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\r5ncnsyq19-h1s4sie4z3.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\dz17jqswbd-63fj8s7r0e.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\gbotmfwu95-0j3bgjxly4.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\0xy1ye9uio-47otxtyo56.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mq4lw2vzq7-4v8eqarkd7.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\5dbjxqaunn-356vix0kms.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\fc0txgymmt-83jwlth58m.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\v84g1f8xb7-mrlpezrjn3.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\tct6ucy76c-lzl9nlhx6b.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7fktbc0s1r-ag7o75518u.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\9wg76g7xit-x0q3zqp4vz.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\ge8euqcxf1-0i3buxo5is.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mc7pcayq8c-o1o13a6vjx.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\srhf5kjwdy-ttgo8qnofa.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\1iv1ywjztz-2z0ns9nrw6.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\a1tkkba8gl-muycvpuwrr.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\hxm858xkej-87fc7y1x7t.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\b6lx6vvi43-mlv21k5csn.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-s.E228561B.Up2Date
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\refint\dotnet-store.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.pdb
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.genruntimeconfig.cache
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\ref\dotnet-store.dll
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\z4lizsm2xf-khj5hepcmn.gz
+C:\Users\Dell\Desktop\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\tirndvsq26-hlcejebcki.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\appsettings.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.staticwebassets.endpoints.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.staticwebassets.runtime.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.exe
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.deps.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.runtimeconfig.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\dotnet-store.pdb
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.AssemblyInfo.cs
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.RazorAssemblyInfo.cache
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.RazorAssemblyInfo.cs
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\scopedcss\bundle\dotnet-store.styles.css
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\z4lizsm2xf-khj5hepcmn.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\v6fbf8u7hm-l6j59c68gs.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\2v6xp16du8-61n19gt1b8.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\t7hgfmq9h6-f6guyl0605.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\prp9f1ih76-xtxxf3hu2r.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\d6xi74t1eo-bqjiyaj88i.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\bczleuiame-c2jlpeoesf.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mowre5qin0-erw9l3u2r3.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\j0e5e27uvt-aexeepp0ev.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\qea37c3vz3-d7shbmvgxk.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\w8043o64n7-ausgxo2sd3.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\x3w9whbfxm-k8d9w2qqmf.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\d7yidiua4a-cosvhxvwiu.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7fbjfn6esv-ub07r2b239.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\we7vu4vplo-fvhpjtyr6v.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\hriwo8fg9p-b7pk76d08c.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\q40zvspqsy-fsbi9cje9m.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\9pp45kcvm6-rzd6atqjts.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\z0lqrdovhm-ee0r1s7dh0.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\r5tbkymd28-dxx9fxp4il.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\afb3wki1ps-jd9uben2k1.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\51a581u5pe-khv3u5hwcm.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\kongjxjzlh-r4e9w2rdcm.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\y2nrnakdvp-lcd1t2u6c8.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\edztotycqx-c2oey78nd0.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\d4itx7kl9j-tdbxkamptv.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\lqymlb8z0d-j5mq2jizvt.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\bsufrrpzwh-06098lyss8.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\ptg7zf03ry-nvvlpmu67g.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\djp9ztln5t-s35ty4nyc5.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mh6qpevfjp-pj5nd1wqec.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\75c22zklg5-46ein0sx1k.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7pk3ufpkrk-v0zj4ognzu.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\rc56k1xgxh-37tfw0ft22.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\9ak269depl-hrwsygsryq.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\nz9zht9tnt-pk9g2wxc8p.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\gbr9vdp9eh-ft3s53vfgj.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\xaftpstwhu-6cfz1n2cew.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\lfhfpl1uhq-6pdc2jztkx.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\m96audmhfi-493y06b0oq.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\4e12ivfcij-iovd86k7lj.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7j8e6yn5fp-vr1egmr9el.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\6w8hojrmdk-kbrnm935zg.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\i3go1sv32n-jj8uyg4cgr.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7g8f8j56gh-y7v9cxd14o.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\2ftcz011n8-notf2xhcfb.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\r5ncnsyq19-h1s4sie4z3.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\dz17jqswbd-63fj8s7r0e.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\gbotmfwu95-0j3bgjxly4.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\0xy1ye9uio-47otxtyo56.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mq4lw2vzq7-4v8eqarkd7.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\5dbjxqaunn-356vix0kms.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\fc0txgymmt-83jwlth58m.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\v84g1f8xb7-mrlpezrjn3.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\tct6ucy76c-lzl9nlhx6b.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\7fktbc0s1r-ag7o75518u.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\9wg76g7xit-x0q3zqp4vz.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\ge8euqcxf1-0i3buxo5is.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\mc7pcayq8c-o1o13a6vjx.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\srhf5kjwdy-ttgo8qnofa.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\1iv1ywjztz-2z0ns9nrw6.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\a1tkkba8gl-muycvpuwrr.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\hxm858xkej-87fc7y1x7t.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\b6lx6vvi43-mlv21k5csn.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-s.E228561B.Up2Date
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\refint\dotnet-store.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.pdb
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\dotnet-store.genruntimeconfig.cache
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\ref\dotnet-store.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\ybqhv9wpbv-bqsksz9y7a.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\48lvmql9bb-dktegck0x9.gz
+C:\Users\Dell\Desktop\udemy\3_13_eticaret_sablonunun_uygulanmasi\3_13_eticaret_sablonunun_uygulanmasi\dotnet-store\obj\Debug\net9.0\compressed\tirndvsq26-gx6cfjunvm.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\appsettings.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\dotnet-store.staticwebassets.runtime.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\dotnet-store.staticwebassets.endpoints.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\dotnet-store.exe
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\dotnet-store.deps.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\dotnet-store.runtimeconfig.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\dotnet-store.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\dotnet-store.pdb
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.AssemblyInfo.cs
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.RazorAssemblyInfo.cache
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.RazorAssemblyInfo.cs
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\scopedcss\bundle\dotnet-store.styles.css
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\xqplraalgj-cwlcsa1eav.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\17loda70b5-m2p1toqeyf.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\hzqfzbb3ip-wm1dnczyak.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\5p4nm8v20t-qmm98n6ry0.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\syg4sa78xj-ewv2a6wixw.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\1arw9sdrc6-jfm3rcjzyc.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\1f6pth4mp2-akmhyfivmy.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\vptv8478h7-x8fnk1bhg7.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ldc75135dv-zk3snyengw.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\cs7kmxmit2-q3n68jwt9f.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\92dw9bzgv5-0c1d32ph4u.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\pi1hmn62me-gnxria04pl.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ywt05a4vsi-zqltuijmmh.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\8d5zcftqde-m63nr5e1wm.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\o1yjvyqilq-gaqwphjnqn.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\u2iqrxgzlt-ru2cxr19xd.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\tbpqwz8lru-sovr1pp57m.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\pxbjqq97l3-e6lxb1zo4r.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\nlsqr398qk-uyc8cyps1s.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\18uptlt61b-cymb3pma5s.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\vtgo2fcf3b-r7fcis5f5w.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\n141wii3v3-qgdusir5wo.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\h9sojfqxai-abqchyd4ey.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\jmgpxplxrr-duzqaujvcb.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\bk9s9tzzk3-6kh6g3t9s6.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\nfoq2gskwd-5rzq459b4c.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\z0v47430rw-z27kpi724c.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\3oyc235v1w-ssodwtr8me.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\6xgnl5gspm-wyzj39ldk5.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ifoags6dbl-59b9ma3wnj.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ixo5i0g033-sul8q0jcid.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\000brhe0jl-ra1e54wghy.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\79wcqdxvqe-2bo1c34vsp.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\fxc43zkpgl-yfbl1mg38h.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\yob54lhjzd-9gq32dhbrm.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\u0w3ph9f3p-dqnj1qjzns.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\gpda78u0ih-rh0m0hz4su.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\zzxxe1hton-evu8y4tl4x.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\9a60zhpbl7-b59oeg5zbp.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\vg4jrb1c4s-026e6kk7rh.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\vnn005eyw6-8odm1nyag1.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\o76fbi1kvj-5tux705jrt.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\t9ix1q5ybd-8h82c988d2.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\co3rfh9kxl-fijaqoo955.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\4j35gpauan-ys2tyb6s49.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\362wcln9yg-lhbtj9850u.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ql1kb40tsh-u6djazel9b.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\rm3dxsh58j-wvublzrdv8.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\7w2stu8ol6-259makaqpv.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\7v3zzps8qx-whkg23h785.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\nmmnxzaugr-ld7xckwkli.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\8a4wsbdodx-p88p7jyaev.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\wreyqjjkeu-za30oyn8rw.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\in1ob7hkvh-5svw5dju7q.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ymv6wesd4x-ir474ug6zy.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\p7glnn314n-5cl6jzyzps.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\n6jnkhd9t7-a2c1phmbzv.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\mbg3e5ja2c-id5vwp8p47.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\8wlgra2ysq-jc95ic8utn.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\bwta22kh2a-hkjanwuenb.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\lhzn1unc2u-ei34i8mvrx.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\mzog0ap8jp-me600wh90d.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\rrrl70zoxr-2rjw4dq9h9.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\gmxafcn2ci-a6t7u1k04x.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\5junjf7j3s-caoa9yso7c.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\zj3ifhz3jt-kdgqnhztwv.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\nx4bd8b7p6-cekyg9rg6z.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\sqhtkolkuy-mw7z48001k.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\uvpe1ioaza-1ilc31n3am.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\caa263p7pw-3l9chzdxpl.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\99q0s1wg1v-sn86lzzga5.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\q8mtybum23-5sbxvl0y7h.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\z4lizsm2xf-e27ub78fj3.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\tirndvsq26-gx6cfjunvm.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ybqhv9wpbv-bqsksz9y7a.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\48lvmql9bb-dktegck0x9.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\v6fbf8u7hm-l6j59c68gs.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\2v6xp16du8-61n19gt1b8.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\4ko7n763ii-5ipweew5fc.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\t7hgfmq9h6-f6guyl0605.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\prp9f1ih76-xtxxf3hu2r.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\d6xi74t1eo-bqjiyaj88i.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\bczleuiame-c2jlpeoesf.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\mowre5qin0-erw9l3u2r3.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\j0e5e27uvt-aexeepp0ev.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\qea37c3vz3-d7shbmvgxk.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\w8043o64n7-ausgxo2sd3.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\x3w9whbfxm-k8d9w2qqmf.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\d7yidiua4a-cosvhxvwiu.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\7fbjfn6esv-ub07r2b239.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\we7vu4vplo-fvhpjtyr6v.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\hriwo8fg9p-b7pk76d08c.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\q40zvspqsy-fsbi9cje9m.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\9pp45kcvm6-rzd6atqjts.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\z0lqrdovhm-ee0r1s7dh0.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\r5tbkymd28-dxx9fxp4il.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\afb3wki1ps-jd9uben2k1.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\51a581u5pe-khv3u5hwcm.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\kongjxjzlh-r4e9w2rdcm.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\y2nrnakdvp-lcd1t2u6c8.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\edztotycqx-c2oey78nd0.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\d4itx7kl9j-tdbxkamptv.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\lqymlb8z0d-j5mq2jizvt.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\bsufrrpzwh-06098lyss8.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ptg7zf03ry-nvvlpmu67g.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\djp9ztln5t-s35ty4nyc5.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\mh6qpevfjp-pj5nd1wqec.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\75c22zklg5-46ein0sx1k.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\7pk3ufpkrk-v0zj4ognzu.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\rc56k1xgxh-37tfw0ft22.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\9ak269depl-hrwsygsryq.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\nz9zht9tnt-pk9g2wxc8p.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\gbr9vdp9eh-ft3s53vfgj.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\xaftpstwhu-6cfz1n2cew.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\lfhfpl1uhq-6pdc2jztkx.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\m96audmhfi-493y06b0oq.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\4e12ivfcij-iovd86k7lj.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\7j8e6yn5fp-vr1egmr9el.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\6w8hojrmdk-kbrnm935zg.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\i3go1sv32n-jj8uyg4cgr.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\7g8f8j56gh-y7v9cxd14o.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\2ftcz011n8-notf2xhcfb.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\r5ncnsyq19-h1s4sie4z3.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\dz17jqswbd-63fj8s7r0e.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\gbotmfwu95-0j3bgjxly4.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\0xy1ye9uio-47otxtyo56.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\mq4lw2vzq7-4v8eqarkd7.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\5dbjxqaunn-356vix0kms.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\fc0txgymmt-83jwlth58m.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\v84g1f8xb7-mrlpezrjn3.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\tct6ucy76c-lzl9nlhx6b.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\7fktbc0s1r-ag7o75518u.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\9wg76g7xit-x0q3zqp4vz.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\ge8euqcxf1-0i3buxo5is.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\mc7pcayq8c-o1o13a6vjx.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\srhf5kjwdy-ttgo8qnofa.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\1iv1ywjztz-2z0ns9nrw6.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\a1tkkba8gl-muycvpuwrr.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\hxm858xkej-87fc7y1x7t.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\compressed\b6lx6vvi43-mlv21k5csn.gz
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-s.E228561B.Up2Date
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\refint\dotnet-store.dll
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.pdb
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\dotnet-store.genruntimeconfig.cache
+C:\Users\Dell\Desktop\dotnet-store - upd2026\obj\Debug\net9.0\ref\dotnet-store.dll

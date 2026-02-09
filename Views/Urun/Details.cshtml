@@ -1,0 +1,73 @@
+@model Urun
+@{
+    Layout = "_SiteLayout";
+}
+
+
+@section Bar {
+    @await Component.InvokeAsync("Navbar")
+}
+
+<section id="product-detail" class="section product-detail">
+  <div class="container">
+
+    <div class="row align-items-center gy-5">
+
+      <!-- ÜRÜN GÖRSEL -->
+      <div class="col-lg-6">
+        <div class="product-image-wrapper">
+     <img src="@Url.Content($"~/img/{Model.Resim}")"
+     class="img-fluid" />
+
+
+
+
+
+        </div>
+      </div>
+
+      <!-- ÜRÜN BİLGİ -->
+      <div class="col-lg-6">
+        <div class="product-detail-content">
+
+          <span class="product-badge">RDK Elektronik</span>
+
+          <h1>@Model.UrunAdi</h1>
+
+          <p class="product-description">
+            @Model.Aciklama
+          </p>
+
+          <!-- ÖZELLİKLER -->
+          <ul class="product-features">
+            <li><i class="bi bi-check-circle-fill"></i> Uzaktan kontrol edilebilir</li>
+            <li><i class="bi bi-check-circle-fill"></i> Endüstriyel kullanım</li>
+            <li><i class="bi bi-check-circle-fill"></i> Yerli üretim</li>
+            <li><i class="bi bi-check-circle-fill"></i> Teknik destek</li>
+          </ul>
+
+          <!-- BUTONLAR -->
+      <a href="https://wa.me/905367090622?text=@Uri.EscapeDataString($"Merhaba, {Model.UrunAdi} ürünü için teklif almak istiyorum.")"
+   target="_blank"
+   class="btn btn-primary btn-lg">
+   <i class="bi bi-whatsapp"></i> Teklif Al
+</a>
+
+
+     <a href="/Urun/Index"
+   class="btn btn-outline-primary btn-lg">
+   <i class="bi bi-arrow-left"></i> Ürünlere Dön
+</a>
+
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+

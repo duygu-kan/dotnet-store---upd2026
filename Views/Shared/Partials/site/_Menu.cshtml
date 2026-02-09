@@ -1,0 +1,33 @@
+@model List<Kategori>
+
+<nav id="navmenu" class="navmenu">
+    <ul>
+
+        <li>
+            <a asp-controller="Home" asp-action="Index" class="active">
+                Anasayfa
+            </a>
+        </li>
+
+        <li class="dropdown">
+            <a href="#">
+                <span>Kategoriler</span>
+                <i class="bi bi-chevron-down"></i>
+            </a>
+
+            <ul>
+                @foreach (var kategori in Model)
+                {
+                    <li>
+                        <a href="/urunler/@kategori.Url">
+                            @kategori.KategoriAdi
+                        </a>
+                    </li>
+                }
+            </ul>
+        </li>
+
+    </ul>
+
+    <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+</nav>
